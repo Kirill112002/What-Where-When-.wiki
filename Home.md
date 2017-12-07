@@ -8,3 +8,5 @@ Welcome to the What-Where-When- wiki!
   6) SQLite3-база данных(таблица(номер вопроса;вопрос;картинка к вопросу;ответ(1..∞)(в столбик)))
   7) SELECT * FROM Customers
      WHERE CustomerID=1;-для отбора ответов под нужный номер вопроса
+  8) INSERT INTO Customers (CustomerName, ContactName, Address, City, PostalCode, Country)
+     VALUES ('Cardinal', 'Tom B. Erichsen', 'Skagen 21', 'Stavanger', '4006', 'Norway');-для ввода вопросов
