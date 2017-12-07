@@ -5,4 +5,6 @@ Welcome to the What-Where-When- wiki!
   3) нарисовать стол, письма(круг,письмо) 
   4) http://python.cocos2d.org/doc/programming_guide/quickstart.html
   5) посмотреть в группе вк
-  6) SQLite3-база данных(таблица(номер;вопрос;ответ(1..&#8734)))
+  6) SQLite3-база данных(таблица(номер вопроса;вопрос;картинка к вопросу;ответ(1..∞)(в столбик)))
+  7) SELECT * FROM Customers
+     WHERE CustomerID=1;-для отбора ответов под нужный номер вопроса
