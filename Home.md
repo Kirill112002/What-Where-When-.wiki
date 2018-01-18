@@ -12,3 +12,4 @@ Welcome to the What-Where-When- wiki!
   --8) INSERT INTO Customers (CustomerName, ContactName, Address, City, PostalCode, Country)
   --   VALUES ('Cardinal', 'Tom B. Erichsen', 'Skagen 21', 'Stavanger', '4006', 'Norway');-для ввода вопросов
   9) SELECT * FROM table ORDER BY RANDOM() LIMIT 13;(либо SELECT * FROM table ORDER BY RANDOM() LIMIT 12   +1 вопрос отдельно(13 сектор));
+ 10) tkinter
