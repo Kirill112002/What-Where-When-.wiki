@@ -13,3 +13,4 @@ Welcome to the What-Where-When- wiki!
   --   VALUES ('Cardinal', 'Tom B. Erichsen', 'Skagen 21', 'Stavanger', '4006', 'Norway');-для ввода вопросов
   9) SELECT * FROM table ORDER BY RANDOM() LIMIT 13;(либо SELECT * FROM table ORDER BY RANDOM() LIMIT 12   +1 вопрос отдельно(13 сектор));
  10) tkinter(http://infohost.nmt.edu/tcc/help/pubs/tkinter/web/index.html)
+ 11) http://paintnet.ru/
