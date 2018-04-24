@@ -1,2 +1,9 @@
 7b917b
 505050
+00cccc
+ff6e4a
+ff47ca
+131313
+3caa3c
+fae7b5
+f7f21a
